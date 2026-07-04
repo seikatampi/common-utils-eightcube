@@ -12,8 +12,8 @@ import (
 
 	"github.com/dgrijalva/jwt-go"
 	"github.com/gorilla/mux"
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/errs"
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/logger"
+	"github.com/seikatampi/common-utils-eightcube/errs"
+	"github.com/seikatampi/common-utils-eightcube/logger"
 	"go.uber.org/zap"
 )
 

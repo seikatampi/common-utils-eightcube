@@ -21,8 +21,8 @@ import (
 	"unicode"
 
 	"github.com/jinzhu/gorm"
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/errs"
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/logger"
+	"github.com/seikatampi/common-utils-eightcube/errs"
+	"github.com/seikatampi/common-utils-eightcube/logger"
 	"go.uber.org/zap"
 )
 

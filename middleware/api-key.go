@@ -5,7 +5,7 @@ import (
 	"net/http"
 
 	"github.com/gorilla/mux"
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/domain"
+	"github.com/seikatampi/common-utils-eightcube/domain"
 )
 
 type contextKey string

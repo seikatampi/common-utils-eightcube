@@ -3,8 +3,8 @@ package domain
 import (
 	"time"
 
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/dto"
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/errs"
+	"github.com/seikatampi/common-utils-eightcube/dto"
+	"github.com/seikatampi/common-utils-eightcube/errs"
 )
 
 type Repository interface {

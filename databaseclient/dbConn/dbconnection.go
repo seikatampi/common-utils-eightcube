@@ -5,7 +5,7 @@ import (
 	"fmt"
 
 	"github.com/jackc/pgx/v5/pgxpool"
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/logger"
+	"github.com/seikatampi/common-utils-eightcube/logger"
 	"go.uber.org/zap"
 )
 

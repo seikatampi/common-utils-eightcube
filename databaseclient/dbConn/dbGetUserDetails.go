@@ -4,7 +4,7 @@ import (
 	"context"
 	"database/sql"
 
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/errs"
+	"github.com/seikatampi/common-utils-eightcube/errs"
 )
 
 type UserDetails struct {

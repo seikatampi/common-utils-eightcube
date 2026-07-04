@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"time"
 
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/logger"
+	"github.com/seikatampi/common-utils-eightcube/logger"
 	"go.uber.org/zap"
 )
 

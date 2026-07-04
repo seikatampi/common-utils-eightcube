@@ -6,7 +6,7 @@ import (
 	"log"
 
 	"github.com/jackc/pgx/v5/pgxpool"
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/errs"
+	"github.com/seikatampi/common-utils-eightcube/errs"
 )
 
 type apiKeyRepo struct {

@@ -1,9 +1,9 @@
 package service
 
 import (
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/domain"
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/dto"
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/errs"
+	"github.com/seikatampi/common-utils-eightcube/domain"
+	"github.com/seikatampi/common-utils-eightcube/dto"
+	"github.com/seikatampi/common-utils-eightcube/errs"
 )
 
 type Service interface {

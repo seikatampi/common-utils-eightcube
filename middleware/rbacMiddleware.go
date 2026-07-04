@@ -3,8 +3,8 @@ package middleware
 import (
 	"net/http"
 
-	databaseClient "gitlab.nzminds.in/avrox-ai/backend/common-utils/databaseclient/dbConn"
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/logger"
+	databaseClient "github.com/seikatampi/common-utils-eightcube/databaseclient/dbConn"
+	"github.com/seikatampi/common-utils-eightcube/logger"
 	"go.uber.org/zap"
 )
 

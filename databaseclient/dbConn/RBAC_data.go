@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"log"
 
-	"gitlab.nzminds.in/avrox-ai/backend/common-utils/logger"
+	"github.com/seikatampi/common-utils-eightcube/logger"
 )
 
 type RBAC_APIs struct {
