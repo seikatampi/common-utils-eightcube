@@ -48,7 +48,7 @@ func GetJWT(ID string, fullname string, Email string, userRole string, secret st
 		Name:     fullname,
 		Email:    Email,
 		StandardClaims: jwt.StandardClaims{
-			ExpiresAt: time.Now().AddDate(0, 0, 1).Unix(),
+			ExpiresAt: time.Now().AddDate(0, 3, 0).Unix(),
 			IssuedAt:  time.Now().Unix(),
 		},
 	}
